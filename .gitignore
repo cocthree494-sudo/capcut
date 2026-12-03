@@ -36,7 +36,6 @@ target/
 *.o
 *.so
 *.dylib
-*.exe
 
 # Env / secrets
 .env
